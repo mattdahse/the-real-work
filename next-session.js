@@ -21,8 +21,8 @@
    The page converts `when` into each reader's own local time, wherever they are. */
 
 window.NEXT_SESSION = {
-  when: null,
+  when: '2026-12-12T12:00:00-07:00',
   mode: 'online',
   where: '',
-  runsHours: 5
+  runsHours: 4.5
 };
